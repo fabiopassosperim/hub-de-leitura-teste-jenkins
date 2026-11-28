@@ -1,5 +1,5 @@
 {
-  "name": "hub-de-leitura-teste-ui",
+  "name": "hub-de-leitura-teste-jenkins",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -8,15 +8,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fabiopassosperim/hub-de-leitura-teste-ui.git"
+    "url": "git+https://github.com/fabiopassosperim/hub-de-leitura-teste-jenkins.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/fabiopassosperim/hub-de-leitura-teste-ui/issues"
+    "url": "https://github.com/fabiopassosperim/hub-de-leitura-teste-jenkins/issues"
   },
-  "homepage": "https://github.com/fabiopassosperim/hub-de-leitura-teste-ui#readme",
+  "homepage": "https://github.com/fabiopassosperim/hub-de-leitura-teste-jenkins#readme",
   "dependencies": {
     "@faker-js/faker": "^10.6.0",
     "cypress": "^16.2.0"
