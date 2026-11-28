@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -14,10 +15,9 @@ pipeline {
 
         stage('Execução dos testes') {
             steps {
-                sh 'npm test'
+                sh 'CYPRESS_VERIFY_TIMEOUT=60000 npm test'
             }
         }
-    }    
-        
-         
+    }
 }
+
